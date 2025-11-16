@@ -1,0 +1,56 @@
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfoInputs.cache
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfo.cs
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.csproj.CoreCompileInputs.cache
+C:\Users\Расад\Desktop\Restoran\Restoran\bin\Debug\net9.0\Restoran.exe
+C:\Users\Расад\Desktop\Restoran\Restoran\bin\Debug\net9.0\Restoran.deps.json
+C:\Users\Расад\Desktop\Restoran\Restoran\bin\Debug\net9.0\Restoran.runtimeconfig.json
+C:\Users\Расад\Desktop\Restoran\Restoran\bin\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran\Restoran\bin\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\refint\Restoran.dll
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\Restoran.genruntimeconfig.cache
+C:\Users\Расад\Desktop\Restoran\Restoran\obj\Debug\net9.0\ref\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\bin\Debug\net9.0\Restoran.exe
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\bin\Debug\net9.0\Restoran.deps.json
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\bin\Debug\net9.0\Restoran.runtimeconfig.json
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\bin\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\bin\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfoInputs.cache
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfo.cs
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.csproj.CoreCompileInputs.cache
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\refint\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\Restoran.genruntimeconfig.cache
+C:\Users\Расад\Desktop\Restoran - Copy\Restoran\obj\Debug\net9.0\ref\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\bin\Debug\net9.0\Restoran.exe
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\bin\Debug\net9.0\Restoran.deps.json
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\bin\Debug\net9.0\Restoran.runtimeconfig.json
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\bin\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\bin\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfoInputs.cache
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfo.cs
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.csproj.CoreCompileInputs.cache
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\refint\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\Restoran.genruntimeconfig.cache
+C:\Users\Расад\Desktop\Restoran - Proyekt\Restoran\obj\Debug\net9.0\ref\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\bin\Debug\net9.0\Restoran.exe
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\bin\Debug\net9.0\Restoran.deps.json
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\bin\Debug\net9.0\Restoran.runtimeconfig.json
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\bin\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\bin\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfoInputs.cache
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.AssemblyInfo.cs
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.csproj.CoreCompileInputs.cache
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\refint\Restoran.dll
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.pdb
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\Restoran.genruntimeconfig.cache
+C:\Users\Расад\Desktop\Restoran - Proyekt - Copy\Restoran\obj\Debug\net9.0\ref\Restoran.dll
